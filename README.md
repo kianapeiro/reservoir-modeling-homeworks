@@ -16,3 +16,7 @@ Homework solutions from the *Reservoir Modeling & Simulation* course at **Amirka
 - `hw2/hw2_solution.py` solves the diffusivity-based pressure equation and animates profiles (`pressure_sensitivity_bvo.png` shows sensitivity to Bo).
 
 Each homework folder includes its assignment statement and the report (`*_report.pdf`) where available.
+
+![Pressure distribution sensitivity to formation volume factor](hw2/pressure_sensitivity_bvo.png)
+
+*HW2 — reservoir pressure distribution: sensitivity to formation volume factor.*
